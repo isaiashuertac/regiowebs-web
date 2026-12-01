@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diseño de páginas web en Monterrey y campañas de Google Ads para pymes y emprendedores. Sitios modernos, optimizados y listos para convertir visitas en clientes.">
+  <meta name="theme-color" content="#0b1736">
+  <meta property="og:title" content="Regiowebs | Diseño web en Monterrey">
+  <meta property="og:description" content="Convertimos tus ideas en experiencias digitales que hacen crecer tu negocio.">
+  <meta property="og:type" content="website">
+  <title>Regiowebs | Diseño de páginas web en Monterrey</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"/></symbol>
+    <symbol id="icon-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20 8H6M10 20h.01M17 20h.01"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2M22 12h-2M12 22v-2M2 12h2"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4M8 10.5h5M10.5 8v5"/></symbol>
+    <symbol id="icon-mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 18h2"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.1Z"/><path d="M8 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.8 1.8c.1.3.1.5-.1.7l-.6.7c-.2.2-.2.4-.1.6.5 1 1.3 1.8 2.3 2.3.2.1.4.1.6-.1l.8-1c.2-.2.4-.3.7-.2l1.8.9c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.5-1.2.7-1.9.6-1-.1-2.4-.6-4-1.8-1.2-1-2.1-2.1-2.7-3.3-.6-1.1-.8-2.3-.4-3.3Z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Regiowebs, ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <rect width="42" height="42" rx="12" fill="currentColor"/>
+          <path d="M12 31V11h9.2c5.2 0 8.3 2.6 8.3 7 0 2.8-1.5 4.8-4.1 5.9L30 31h-6l-3.6-5.8H17V31h-5Zm5-10h3.8c2.2 0 3.4-.9 3.4-2.6 0-1.8-1.2-2.6-3.4-2.6H17V21Z" fill="#fff"/>
+          <circle cx="31.5" cy="30.5" r="3.5" fill="#39dfc3"/>
+        </svg>
+        <span class="brand-name">regio<span>webs</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+
+      <a class="button button-sm header-cta" href="#contacto">Hablemos de tu proyecto <svg><use href="#icon-arrow-up"/></svg></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg class="menu-icon"><use href="#icon-menu"/></svg>
+        <svg class="close-icon"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-menu" aria-label="Navegación móvil">
+      <a href="#servicios">Servicios <svg><use href="#icon-arrow"/></svg></a>
+      <a href="#beneficios">Beneficios <svg><use href="#icon-arrow"/></svg></a>
+      <a href="#proceso">Proceso <svg><use href="#icon-arrow"/></svg></a>
+      <a href="#proyectos">Proyectos <svg><use href="#icon-arrow"/></svg></a>
+      <a class="button" href="#contacto">Hablemos de tu proyecto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Diseño web & marketing digital · Monterrey</div>
+          <h1 id="hero-title">Tu negocio<br class="title-break"> merece una web<br class="title-break"> que <span>trabaje para&nbsp;ti.</span></h1>
+          <p class="hero-lead">Convertimos tus ideas en sitios web modernos, rápidos y pensados para atraer clientes. Tú enfócate en tu negocio; nosotros nos encargamos de tu presencia digital.</p>
+          <div class="hero-actions">
+            <a class="button button-lg" href="#contacto">Quiero mi sitio web <svg><use href="#icon-arrow"/></svg></a>
+            <a class="text-link" href="#servicios">Explorar servicios <svg><use href="#icon-arrow-up"/></svg></a>
+          </div>
+          <ul class="hero-checks" aria-label="Ventajas principales">
+            <li><svg><use href="#icon-check"/></svg> Diseño a la medida</li>
+            <li><svg><use href="#icon-check"/></svg> Optimización SEO</li>
+            <li><svg><use href="#icon-check"/></svg> Atención personalizada</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Vista previa de un sitio web moderno">
+          <div class="visual-grid"></div>
+          <div class="float-badge float-badge-top">
+            <span class="badge-icon"><svg><use href="#icon-search"/></svg></span>
+            <span><strong>SEO optimizado</strong><small>Listo para destacar en Google</small></span>
+          </div>
+          <div class="browser-mockup">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url"><span></span> tunegocio.com</div>
+              <div class="browser-menu"><i></i><i></i><i></i></div>
+            </div>
+            <div class="mock-site">
+              <div class="mock-nav">
+                <div class="mock-logo"><span></span> norte<span>.</span></div>
+                <div class="mock-nav-lines"><i></i><i></i><i></i></div>
+                <div class="mock-nav-button"></div>
+              </div>
+              <div class="mock-hero">
+                <div class="mock-hero-copy">
+                  <span class="mock-kicker">TU PRÓXIMO GRAN PASO</span>
+                  <div class="mock-title">Haz crecer<br>tu negocio<span>.</span></div>
+                  <div class="mock-text"><i></i><i></i><i></i></div>
+                  <div class="mock-button">Comenzar <span>→</span></div>
+                </div>
+                <div class="mock-art">
+                  <div class="mock-art-circle"></div>
+                  <div class="mock-art-card">
+                    <svg viewBox="0 0 140 115" aria-hidden="true">
+                      <path d="M15 98 49 52l25 25 28-44 25 65" fill="none" stroke="currentColor" stroke-width="3"/>
+                      <path d="m88 34 14-1 1 14" fill="none" stroke="currentColor" stroke-width="3"/>
+                      <circle cx="49" cy="52" r="5" fill="currentColor"/>
+                      <circle cx="74" cy="77" r="5" fill="currentColor"/>
+                    </svg>
+                  </div>
+                  <div class="mock-art-dots"></div>
+                </div>
+              </div>
+              <div class="mock-bottom">
+                <div><span class="mock-bottom-icon"><svg><use href="#icon-code"/></svg></span><p><b></b><i></i></p></div>
+                <div><span class="mock-bottom-icon"><svg><use href="#icon-target"/></svg></span><p><b></b><i></i></p></div>
+                <div><span class="mock-bottom-icon"><svg><use href="#icon-chart"/></svg></span><p><b></b><i></i></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-badge float-badge-bottom">
+            <div class="device-icons"><svg><use href="#icon-mobile"/></svg><span>↔</span><svg><use href="#icon-code"/></svg></div>
+            <span><strong>Diseño responsive</strong><small>Perfecto en cada pantalla</small></span>
+          </div>
+          <div class="visual-dot dot-one"></div>
+          <div class="visual-dot dot-two"></div>
+        </div>
+      </div>
+      <div class="container hero-footer reveal">
+        <p>Tu presencia digital, en buenas manos.</p>
+        <div class="hero-specialties">
+          <span>Diseño web</span><i></i><span>E-commerce</span><i></i><span>Google Ads</span><i></i><span>SEO</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-label">Lo que hacemos</span>
+            <h2 id="services-title">Soluciones digitales para <br><span>hacer crecer tu negocio.</span></h2>
+          </div>
+          <p>No se trata solo de estar en internet. Se trata de destacar, conectar con las personas correctas y convertir oportunidades en resultados.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-web reveal">
+            <div class="service-card-content">
+              <div class="service-number">01</div>
+              <span class="service-icon"><svg><use href="#icon-code"/></svg></span>
+              <h3>Diseño de páginas web</h3>
+              <p>Creamos sitios profesionales que reflejan la esencia de tu marca y convierten visitas en nuevos clientes.</p>
+              <ul class="service-tags"><li>Diseño a la medida</li><li>Autoadministrable</li><li>Responsive</li></ul>
+              <a href="#contacto" class="service-link" data-service="Diseño de página web">Crear mi sitio web <svg><use href="#icon-arrow"/></svg></a>
+            </div>
+            <div class="service-mini-browser" aria-hidden="true">
+              <div class="mini-browser-top"><i></i><i></i><i></i><span></span></div>
+              <div class="mini-browser-body">
+                <div class="mini-browser-nav"><b></b><span><i></i><i></i><i></i></span></div>
+                <div class="mini-browser-main">
+                  <div><small>TU MARCA, AL SIGUIENTE NIVEL</small><strong>Diseño que<br>inspira confianza.</strong><p></p><p></p><button tabindex="-1">Descubre más →</button></div>
+                  <span class="mini-visual"><i></i><b></b><em></em></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card service-ads reveal">
+            <div class="service-number">02</div>
+            <span class="service-icon"><svg><use href="#icon-target"/></svg></span>
+            <h3>Google Ads</h3>
+            <p>Llega a personas que ya buscan lo que ofreces con campañas diseñadas a la medida de tu negocio.</p>
+            <div class="ads-visual" aria-hidden="true">
+              <div class="ads-search"><svg><use href="#icon-search"/></svg><span>tu producto o servicio</span><i></i></div>
+              <div class="ads-result">
+                <div><span></span><b>Tu negocio</b></div>
+                <strong>La solución que estabas buscando</strong>
+                <p></p><p></p>
+              </div>
+              <span class="ads-chip">En el momento correcto <svg><use href="#icon-check"/></svg></span>
+            </div>
+            <a href="#contacto" class="service-link" data-service="Campaña de Google Ads">Quiero atraer clientes <svg><use href="#icon-arrow"/></svg></a>
+          </article>
+
+          <article class="service-card service-shop reveal">
+            <div class="service-number">03</div>
+            <span class="service-icon"><svg><use href="#icon-cart"/></svg></span>
+            <h3>Tiendas en línea</h3>
+            <p>Abre las puertas de tu negocio las 24 horas y ofrece una experiencia de compra fácil y segura.</p>
+            <div class="shop-products" aria-hidden="true">
+              <div class="shop-product"><span class="product-shape shape-one"></span><i></i><b></b></div>
+              <div class="shop-product"><span class="product-shape shape-two"></span><i></i><b></b></div>
+              <div class="shop-product"><span class="product-shape shape-three"></span><i></i><b></b></div>
+            </div>
+            <a href="#contacto" class="service-link" data-service="Tienda en línea">Vender en línea <svg><use href="#icon-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="beneficios" aria-labelledby="benefits-title">
+      <div class="benefits-glow"></div>
+      <div class="container">
+        <div class="benefits-heading reveal">
+          <div>
+            <span class="section-label section-label-light">Todo incluido</span>
+            <h2 id="benefits-title">Todo lo que tu sitio necesita. <br><span>Sin complicaciones.</span></h2>
+          </div>
+          <p>Nos ocupamos de cada detalle técnico para que tengas una presencia digital sólida, segura y preparada para crecer.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal"><span><svg><use href="#icon-search"/></svg></span><div><h3>SEO desde el inicio</h3><p>Estructura optimizada para ayudar a que tus clientes te encuentren en Google.</p></div></article>
+          <article class="benefit-card reveal"><span><svg><use href="#icon-mobile"/></svg></span><div><h3>Perfecto en móviles</h3><p>Una experiencia impecable en celulares, tablets y computadoras.</p></div></article>
+          <article class="benefit-card reveal"><span><svg><use href="#icon-chart"/></svg></span><div><h3>Enfocado en convertir</h3><p>Diseño estratégico que guía a tus visitantes hacia una acción.</p></div></article>
+          <article class="benefit-card reveal"><span><svg><use href="#icon-shield"/></svg></span><div><h3>Hosting, dominio y SSL</h3><p>La tecnología esencial para que tu sitio esté siempre disponible y seguro.</p></div></article>
+          <article class="benefit-card reveal"><span><svg><use href="#icon-pin"/></svg></span><div><h3>Google Business y Maps</h3><p>Configuramos tu perfil para mejorar tu presencia local.</p></div></article>
+          <article class="benefit-card reveal"><span><svg><use href="#icon-mail"/></svg></span><div><h3>Correos empresariales</h3><p>Proyecta profesionalismo con direcciones de correo de tu propio dominio.</p></div></article>
+        </div>
+
+        <div class="benefits-bottom reveal">
+          <div class="analytics-icon"><svg><use href="#icon-chart"/></svg></div>
+          <p><strong>Decisiones con información, no con suposiciones.</strong> Integramos Google Analytics y Search Console para conocer el comportamiento de tus visitantes.</p>
+          <span class="integration-pill"><i class="google-dot"></i> Analytics + Search Console</span>
+          <span class="integration-pill"><svg><use href="#icon-share"/></svg> Redes sociales integradas</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="proceso" aria-labelledby="process-title">
+      <div class="container process-grid">
+        <div class="process-intro reveal">
+          <span class="section-label">Así trabajamos</span>
+          <h2 id="process-title">De una idea a un <br><span>proyecto real.</span></h2>
+          <p>Un proceso claro y cercano. Te acompañamos en cada etapa, sin tecnicismos innecesarios y con comunicación directa.</p>
+          <a class="text-link" href="#contacto">Agendar una primera charla <svg><use href="#icon-arrow"/></svg></a>
+          <div class="process-note"><span>20–30 min</span><p>es todo lo que necesitamos para comenzar a entender tu proyecto.</p></div>
+        </div>
+        <ol class="process-steps">
+          <li class="process-step reveal"><span class="step-number">01</span><div><h3>Conversemos</h3><p>Nos cuentas sobre tu negocio, tus objetivos y lo que necesitas. Escuchamos primero.</p></div><span class="step-dot"></span></li>
+          <li class="process-step reveal"><span class="step-number">02</span><div><h3>Creamos la estrategia</h3><p>Definimos la estructura, el estilo y las herramientas adecuadas para tu proyecto.</p></div><span class="step-dot"></span></li>
+          <li class="process-step reveal"><span class="step-number">03</span><div><h3>Diseñamos y desarrollamos</h3><p>Damos vida a tu sitio y te mantenemos al tanto durante todo el proceso.</p></div><span class="step-dot"></span></li>
+          <li class="process-step reveal"><span class="step-number">04</span><div><h3>Lanzamos y acompañamos</h3><p>Publicamos tu proyecto, revisamos cada detalle y seguimos cerca para ayudarte.</p></div><span class="step-dot"></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section showcase" id="proyectos" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="section-heading showcase-heading reveal">
+          <div><span class="section-label">Diseño con propósito</span><h2 id="showcase-title">Una web para cada <br><span>gran ambición.</span></h2></div>
+          <p>Cada negocio es diferente. Por eso diseñamos experiencias que se adaptan a tus objetivos, tu identidad y tus clientes.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="project-card reveal">
+            <div class="project-preview preview-corporate">
+              <div class="preview-window">
+                <div class="preview-top"><span class="preview-brand">NÓRDICA</span><div><i></i><i></i><i></i></div><b>Contacto</b></div>
+                <div class="corporate-main"><small>ARQUITECTURA & DISEÑO</small><strong>Espacios que<br>cuentan historias.</strong><span>Ver proyectos →</span></div>
+                <div class="corporate-art"><span></span><i></i><b></b></div>
+              </div>
+              <span class="concept-label">Concepto ilustrativo</span>
+            </div>
+            <div class="project-info"><div><span>Sitio corporativo</span><h3>Presencia que inspira confianza</h3></div><svg><use href="#icon-arrow-up"/></svg></div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview preview-store">
+              <div class="preview-window">
+                <div class="preview-top"><span class="preview-brand">origen.</span><div><i></i><i></i><i></i></div><b>0</b></div>
+                <div class="store-title"><small>HECHO PARA DISFRUTARSE</small><strong>Tu momento,<br>tu café.</strong></div>
+                <div class="store-products"><div><span class="coffee-bag bag-one"></span><i></i></div><div><span class="coffee-bag bag-two"></span><i></i></div><div><span class="coffee-bag bag-three"></span><i></i></div></div>
+              </div>
+              <span class="concept-label">Concepto ilustrativo</span>
+            </div>
+            <div class="project-info"><div><span>Tienda en línea</span><h3>Comprar nunca fue tan sencillo</h3></div><svg><use href="#icon-arrow-up"/></svg></div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview preview-landing">
+              <div class="preview-window">
+                <div class="preview-top"><span class="preview-brand">impulso+</span><div><i></i><i></i></div><b>Iniciar</b></div>
+                <div class="landing-main"><small>CRECE SIN LÍMITES</small><strong>Tu próxima meta<br>comienza aquí.</strong><p></p><span>Quiero saber más →</span></div>
+                <div class="landing-art"><span><svg><use href="#icon-arrow-up"/></svg></span><i></i><b></b></div>
+              </div>
+              <span class="concept-label">Concepto ilustrativo</span>
+            </div>
+            <div class="project-info"><div><span>Landing page</span><h3>Campañas que convierten mejor</h3></div><svg><use href="#icon-arrow-up"/></svg></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal"><span class="section-label">Preguntas frecuentes</span><h2 id="faq-title">Antes de comenzar, <br><span>resolvamos tus dudas.</span></h2><p>¿Tienes otra pregunta? Escríbenos y con gusto te orientamos.</p><a class="text-link" href="https://wa.me/528114818950?text=Hola%20Regiowebs%2C%20tengo%20una%20pregunta%20sobre%20sus%20servicios." target="_blank" rel="noopener">Preguntar por WhatsApp <svg><use href="#icon-arrow-up"/></svg></a></div>
+        <div class="faq-list reveal">
+          <details open><summary>¿Qué necesito para comenzar mi sitio web?<span><svg><use href="#icon-plus"/></svg></span></summary><div class="faq-answer"><p>Solo necesitas tener claro qué hace tu negocio y qué quieres lograr. En la primera conversación te ayudamos a definir el contenido, la estructura y los materiales necesarios.</p></div></details>
+          <details><summary>¿Mi página se verá bien en celulares?<span><svg><use href="#icon-plus"/></svg></span></summary><div class="faq-answer"><p>Sí. Todos nuestros sitios se diseñan para adaptarse correctamente a celulares, tablets y computadoras, cuidando tanto la apariencia como la facilidad de uso.</p></div></details>
+          <details><summary>¿El servicio incluye dominio y hosting?<span><svg><use href="#icon-plus"/></svg></span></summary><div class="faq-answer"><p>Sí, podemos integrar el dominio, el hosting y el certificado de seguridad SSL según el plan que elijas, para que no tengas que preocuparte por la parte técnica.</p></div></details>
+          <details><summary>¿Podré actualizar el contenido de mi sitio?<span><svg><use href="#icon-plus"/></svg></span></summary><div class="faq-answer"><p>Podemos crear un sitio autoadministrable para que actualices textos, imágenes o productos. También puedes contar con nuestro acompañamiento para futuros cambios.</p></div></details>
+          <details><summary>¿Cómo puede ayudarme Google Ads?<span><svg><use href="#icon-plus"/></svg></span></summary><div class="faq-answer"><p>Google Ads permite mostrar tu negocio a personas que buscan tus productos o servicios. Diseñamos una estrategia a tu medida para aprovechar mejor tu inversión publicitaria.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-copy">
+            <span class="section-label section-label-light">Hagamos equipo</span>
+            <h2 id="contact-title">Tu próximo proyecto<br>empieza con un <span>hola.</span></h2>
+            <p>Cuéntanos qué tienes en mente. Te contactaremos para conocer tus necesidades y proponerte la mejor forma de llevarlas a internet.</p>
+            <div class="contact-direct">
+              <span>O si lo prefieres, hablemos directamente</span>
+              <a href="https://wa.me/528114818950?text=Hola%20Regiowebs%2C%20me%20interesa%20iniciar%20un%20proyecto." target="_blank" rel="noopener"><i><svg><use href="#icon-whatsapp"/></svg></i><span><small>Escríbenos por WhatsApp</small><strong>81 1481 8950</strong></span><svg><use href="#icon-arrow-up"/></svg></a>
+            </div>
+            <div class="contact-location"><svg><use href="#icon-pin"/></svg> Monterrey, Nuevo León · Trabajamos con negocios de todo México</div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-heading"><h3>Cuéntanos sobre tu proyecto</h3><span>Respondemos a la brevedad.</span></div>
+            <div class="form-row">
+              <label class="field"><span>Nombre <b>*</b></span><input type="text" name="nombre" autocomplete="name" placeholder="¿Cómo te llamas?" required><small class="field-error">Escribe tu nombre.</small></label>
+              <label class="field"><span>WhatsApp <b>*</b></span><input type="tel" name="telefono" autocomplete="tel" inputmode="tel" placeholder="81 0000 0000" required><small class="field-error">Escribe un teléfono válido.</small></label>
+            </div>
+            <label class="field"><span>Correo electrónico <b>*</b></span><input type="email" name="correo" autocomplete="email" placeholder="nombre@empresa.com" required><small class="field-error">Escribe un correo electrónico válido.</small></label>
+            <label class="field"><span>¿Qué necesitas? <b>*</b></span><select name="servicio" required><option value="" selected disabled>Selecciona un servicio</option><option>Diseño de página web</option><option>Tienda en línea</option><option>Campaña de Google Ads</option><option>Rediseño de mi sitio web</option><option>Otro / Necesito orientación</option></select><small class="field-error">Selecciona el servicio que te interesa.</small></label>
+            <label class="field"><span>Platícanos un poco más <em>(opcional)</em></span><textarea name="mensaje" rows="3" placeholder="Me gustaría crear una página para..."></textarea></label>
+            <button class="button button-lg form-submit" type="submit"><span>Enviar por WhatsApp</span><svg><use href="#icon-whatsapp"/></svg></button>
+            <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje listo para compartir.</p>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="#inicio" aria-label="Regiowebs, volver al inicio"><svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="currentColor"/><path d="M12 31V11h9.2c5.2 0 8.3 2.6 8.3 7 0 2.8-1.5 4.8-4.1 5.9L30 31h-6l-3.6-5.8H17V31h-5Zm5-10h3.8c2.2 0 3.4-.9 3.4-2.6 0-1.8-1.2-2.6-3.4-2.6H17V21Z" fill="#fff"/><circle cx="31.5" cy="30.5" r="3.5" fill="#39dfc3"/></svg><span class="brand-name">regio<span>webs</span></span></a><p>Ideas convertidas en experiencias digitales que impulsan tu negocio.</p></div>
+      <div class="footer-links"><h3>Navegación</h3><a href="#servicios">Servicios</a><a href="#beneficios">Beneficios</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a></div>
+      <div class="footer-links"><h3>Servicios</h3><a href="#servicios">Diseño web</a><a href="#servicios">Tiendas en línea</a><a href="#servicios">Google Ads</a><a href="#beneficios">Optimización SEO</a></div>
+      <div class="footer-contact"><h3>¿Tienes un proyecto?</h3><a href="https://wa.me/528114818950" target="_blank" rel="noopener">81 1481 8950 <svg><use href="#icon-arrow-up"/></svg></a><span>Monterrey, N. L., México</span></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year">2026</span> Regiowebs. Todos los derechos reservados.</p><button type="button" id="privacy-open">Aviso de privacidad</button><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/528114818950?text=Hola%20Regiowebs%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Contactar a Regiowebs por WhatsApp"><span>¿Hablamos?</span><svg><use href="#icon-whatsapp"/></svg></a>
+
+  <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title">
+    <button class="dialog-close" type="button" aria-label="Cerrar aviso de privacidad"><svg><use href="#icon-close"/></svg></button>
+    <span class="section-label">Tu información importa</span>
+    <h2 id="privacy-title">Aviso de privacidad</h2>
+    <p>Los datos que compartas mediante este sitio se utilizarán únicamente para atender tu solicitud, dar seguimiento a tu proyecto y ponernos en contacto contigo.</p>
+    <p>No solicitamos información sensible ni compartimos tus datos con terceros para fines publicitarios. Puedes pedir la corrección o eliminación de tu información escribiéndonos por WhatsApp al <a href="https://wa.me/528114818950" target="_blank" rel="noopener">81 1481 8950</a>.</p>
+    <p>El formulario de esta página prepara un mensaje en WhatsApp; tus datos no se almacenan en este sitio.</p>
+    <button class="button dialog-accept" type="button">Entendido</button>
+  </dialog>
+</body>
+</html>
